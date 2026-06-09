@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Ashish Singh 👋
 
-<!--
-**CodeMav88/CodeMav88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technical Recruiter | 12+ Years Experience
 
-Here are some ideas to get you started:
+Specialized in hiring for:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI & Machine Learning
+- Cloud Engineering
+- DevOps & SRE
+- Data Engineering
+- Software Development
+
+## What I Do
+
+- Technical Recruiting
+- Talent Sourcing
+- X-Ray Search
+- Candidate Assessment
+- Market Intelligence
+
+## Skills
+
+- LinkedIn Recruiter
+- Boolean Search
+- GitHub Sourcing
+- Talent Mapping
+- AI-Assisted Recruiting
+
+## Current Focus
+
+🚀 Transitioning into AI-focused recruiting and Business Analysis while helping organizations hire top technology talent.
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/ashish-s-67946aa
+- Email: cbsashish@gmail.com
