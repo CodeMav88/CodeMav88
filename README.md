@@ -1,6 +1,6 @@
 # Hi, I'm Ashish Singh 👋
 
-### Technical Recruiter | 15+ Years Experience
+### Talent Acquisition Delivery Manager | Stakeholder Engagement | Technical Recruiter | 15+ Years Experience
 
 Specialized in hiring for:
 
